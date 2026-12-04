@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">3D Shape Putter</string>
+    <string name="title_activity_main">3D Shape Putter</string>
+    <string name="package_name">com.srathinagiri.shapeputter</string>
+    <string name="custom_url_scheme">com.srathinagiri.shapeputter</string>
+</resources>

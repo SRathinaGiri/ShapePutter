@@ -10,3 +10,7 @@ node_modules/
 
 # Local tooling
 launch.json
+
+# Android (Capacitor) build output
+node_modules/
+www/
